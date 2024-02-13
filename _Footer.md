@@ -1,1 +1,1 @@
-https://github.com/ShaneW0lsh/MilitechTetris/wiki/Team
+[Team](https://github.com/ShaneW0lsh/MilitechTetris/wiki/Team)
