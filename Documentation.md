@@ -7,5 +7,6 @@
 - (Kremlev) Личная ветка разработчика Кремлев Михаил
 - (Chernishov) Личная ветка разработчика Чернышов Артур 
 ***
+UseCase
 ![Диаграмма без названия drawio (15)](https://github.com/ShaneW0lsh/MilitechTetris/assets/145435938/1f08fdb2-86f4-40f6-8acd-4744f1cc9358)
 ***
