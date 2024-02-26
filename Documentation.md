@@ -10,8 +10,8 @@
 ### UseCase
 ***
 ![Диаграмма без названия drawio (15)](https://github.com/ShaneW0lsh/MilitechTetris/assets/145435938/1f08fdb2-86f4-40f6-8acd-4744f1cc9358)
-***
-### Диаграмма классов
 
+### **Диаграмма классов**
+***
 ![Диаграмма без названия drawio (16)](https://github.com/ShaneW0lsh/MilitechTetris/assets/145435938/dea1f6d7-1a0e-453f-8da6-f4cecbe37932)
 ***
